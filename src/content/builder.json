@@ -1,0 +1,67 @@
+{
+  "title": "English practice test",
+  "label": "Interactive demo of creating, taking and scoring a language test",
+  "stages": { "build": "Build", "take": "Take", "score": "Score" },
+  "addTitle": "Add a question",
+  "empty": "Add a question to start the test.",
+  "full": "The demo holds six questions.",
+  "remove": "Remove",
+  "moveUp": "Move up",
+  "back": "Back",
+  "next": "Next",
+  "finish": "Finish",
+  "listen": "Play audio",
+  "record": "Record",
+  "stop": "Stop",
+  "recorded": "Answer recorded",
+  "microphoneNote": "Simulated. Your microphone stays off.",
+  "writeLabel": "Your answer",
+  "points": "points",
+  "total": "Total",
+  "automatic": "Scored automatically",
+  "examiner": "Scored by an examiner",
+  "unanswered": "Not answered",
+  "play": "Play demo",
+  "pause": "Pause demo",
+  "note": "A small demo with sample questions and scores, not the Interactivo interface.",
+  "types": [
+    {
+      "id": "reading",
+      "label": "Reading",
+      "points": 5,
+      "questions": [
+        { "prompt": "She has lived here ___ 2015.", "options": ["since", "for", "from"], "answer": 0 },
+        { "prompt": "If it rains, we ___ at home.", "options": ["stayed", "will stay", "staying"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "listening",
+      "label": "Listening",
+      "points": 5,
+      "questions": [
+        { "prompt": "Which platform does the train leave from?", "audio": "Attention please. The train to Milan now leaves from platform four.", "options": ["Platform 2", "Platform 4", "Platform 7"], "answer": 1 },
+        { "prompt": "What time does the museum close?", "audio": "Good morning. The museum closes at half past five today.", "options": ["5:00", "5:15", "5:30"], "answer": 2 }
+      ]
+    },
+    {
+      "id": "speaking",
+      "label": "Speaking",
+      "points": 10,
+      "sampleScore": 8,
+      "questions": [
+        { "prompt": "Describe a place you would like to visit." },
+        { "prompt": "Talk about a skill you learned recently." }
+      ]
+    },
+    {
+      "id": "writing",
+      "label": "Writing",
+      "points": 10,
+      "sampleScore": 9,
+      "questions": [
+        { "prompt": "Invite a friend to dinner.", "sample": "Hi Sara, would you like to come over for dinner on Friday at eight?" },
+        { "prompt": "Thank a colleague for their help.", "sample": "Thank you for helping me finish the report on time." }
+      ]
+    }
+  ]
+}

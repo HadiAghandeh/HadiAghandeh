@@ -1,0 +1,8 @@
+[
+  { "name": "Backend", "items": ["PHP", "Laravel", "Node.js", "TypeScript", "WebSockets", "REST APIs", "Event-driven systems", "SAML SSO"] },
+  { "name": "Frontend", "items": ["JavaScript", "TypeScript", "Vue.js", "Vuetify", "React", "Next.js", "Tailwind CSS", "Bootstrap 5"] },
+  { "name": "Cloud", "items": ["ECS Fargate", "Lambda", "S3", "CloudFront", "SQS", "RDS", "MediaConvert", "IVS"] },
+  { "name": "DevOps", "items": ["Docker", "CI/CD", "CodePipeline", "CodeBuild", "ECR", "CloudWatch"] },
+  { "name": "Data", "items": ["MySQL", "PostgreSQL", "Aurora", "DynamoDB"] },
+  { "name": "Research", "items": ["Device simulation", "Scientific modelling", "Research methodology"] }
+]

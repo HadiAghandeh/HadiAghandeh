@@ -1,0 +1,36 @@
+{
+  "degrees": [
+    {
+      "period": "2015 to 2017",
+      "title": "MSc in Electrical Engineering, Electronics",
+      "school": "Mehr Astan Institute of Higher Education",
+      "place": "Astaneh Ashrafie, Iran",
+      "grade": "18.78 / 20",
+      "text": "Thesis: Simulation and Analysis of a Heterostructure Design in the Channel–Source Region and Gate Oxide of a Junctionless Tunnel Field-Effect Transistor for a High-Performance Device."
+    },
+    {
+      "period": "2007 to 2011",
+      "title": "BSc in Electrical Engineering, Electronics",
+      "school": "Islamic Azad University, Lahijan Branch",
+      "place": "Lahijan, Iran",
+      "grade": "",
+      "text": "Circuits, analogue and digital electronics, programming, microprocessors, control systems and telecommunications, with a final project and internship."
+    }
+  ],
+  "levels": ["A1", "A2", "B1", "B2", "C1", "C2"],
+  "nativeLabel": "Native",
+  "languages": [
+    { "name": "Persian", "native": true },
+    { "name": "Gilaki", "native": true },
+    {
+      "name": "English",
+      "skills": [
+        { "label": "Reading", "level": "C1" },
+        { "label": "Spoken production", "level": "C1" },
+        { "label": "Spoken interaction", "level": "C1" },
+        { "label": "Listening", "level": "B2" },
+        { "label": "Writing", "level": "B2" }
+      ]
+    }
+  ]
+}

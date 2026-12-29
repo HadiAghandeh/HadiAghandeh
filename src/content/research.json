@@ -1,0 +1,54 @@
+{
+  "deviceLabel": "Cross-section of a double-gate heterostructure junctionless tunnel transistor",
+  "deviceNote": "Schematic, not to scale.",
+  "parts": [
+    {
+      "id": "gate",
+      "label": "Double-material gate",
+      "text": "Two metals with different work functions share one gate, so each end of the channel can be shaped separately."
+    },
+    {
+      "id": "junction",
+      "label": "Heterostructure",
+      "text": "The source and channel are different semiconductors. Where they meet, the tunnelling barrier gets thinner and more current flows when the device is on."
+    },
+    {
+      "id": "oxide",
+      "label": "Gate oxide",
+      "text": "A thin insulator between gate and channel. Its design sets how firmly the gate controls the current."
+    },
+    {
+      "id": "doping",
+      "label": "Gaussian doping",
+      "text": "Doping that fades smoothly instead of stopping sharply. It suppresses ambipolar current, the leakage that flows when the gate is driven the wrong way."
+    }
+  ],
+  "bands": {
+    "sliderLabel": "Gate voltage",
+    "off": "Off: the barrier is too wide to cross",
+    "between": "Switching: a few electrons get through",
+    "on": "On: electrons tunnel into the channel",
+    "source": "Source",
+    "channel": "Channel",
+    "drain": "Drain",
+    "caption": "Energy bands of a tunnel transistor. A simplified drawing, not simulation data.",
+    "description": "Animated energy band diagram of a tunnel field-effect transistor. Raising the gate voltage lowers the channel bands until electrons tunnel from the source into the channel and flow to the drain."
+  },
+  "publications": [
+    {
+      "year": 2017,
+      "title": "Gate engineered heterostructure junctionless TFET with Gaussian doping profile for ambipolar suppression and electrical performance improvement",
+      "authors": "Aghandeh, H., & Ziabari, S. A. S.",
+      "venue": "Superlattices and Microstructures, 111, 103-114",
+      "url": "https://doi.org/10.1016/j.spmi.2017.06.018"
+    },
+    {
+      "year": 2018,
+      "title": "Representation of double material gate hetero-structure junctionless tunnel field effect transistor for analog and digital applications",
+      "authors": "Aghandeh, H., & Sedigh, Z. S. A.",
+      "venue": "Electronic Industries, 8(4), 77-86",
+      "url": ""
+    }
+  ],
+  "linkLabel": "Read the paper"
+}

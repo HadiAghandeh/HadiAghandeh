@@ -1,0 +1,45 @@
+{
+  "name": "Hadi Aghandeh",
+  "siteUrl": "https://hadiaghandeh.github.io/HadiAghandeh/",
+  "pageTitle": "Hadi Aghandeh, full-stack developer and researcher",
+  "pageDescription": "Senior full-stack developer building digital assessment platforms with Laravel, Vue and AWS, and an interdisciplinary researcher.",
+  "nav": [
+    { "label": "Work", "href": "#work" },
+    { "label": "Research", "href": "#research" },
+    { "label": "Skills", "href": "#skills" },
+    { "label": "Education", "href": "#education" }
+  ],
+  "hero": {
+    "role": "Senior full-stack developer and interdisciplinary researcher",
+    "intro": "I work on Interactivo, a platform for language assessment: creating tests, running exams and scoring them, on cloud infrastructure built to scale.",
+    "primaryAction": { "label": "See my work", "href": "#work" }
+  },
+  "about": {
+    "photo": "portrait.png",
+    "photoAlt": "Portrait of Hadi Aghandeh",
+    "lead": "I started in electronics, moved into software, and now work where engineering meets research.",
+    "paragraphs": [
+      "I have an MSc in Electrical Engineering and approximately seven years of professional software development experience, designing scalable web applications, backend systems, cloud infrastructure and digital assessment platforms.",
+      "As a Visiting Research Fellow at the CILS Centre, Università per Stranieri di Siena, I contributed to research on technology and AI for language learning and assessment. I like applying software engineering and research methods to real-world problems."
+    ]
+  },
+  "headings": {
+    "work": "Work",
+    "research": "Research",
+    "researchIntro": "My MSc work modelled a transistor that switches by quantum tunnelling. Pick a part to see what it does.",
+    "skills": "Skills",
+    "education": "Education",
+    "languages": "Languages"
+  },
+  "contact": {
+    "title": "Have a platform to build or a question to research?",
+    "text": "I'm happy to talk about full-stack work, cloud architecture and research collaborations.",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/HadiAghandeh" },
+      { "label": "Email", "url": "" },
+      { "label": "LinkedIn", "url": "" },
+      { "label": "Google Scholar", "url": "" }
+    ]
+  },
+  "footer": "Built with React."
+}

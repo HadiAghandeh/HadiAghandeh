@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Hadi Aghandeh, Senior full-stack developer and interdisciplinary researcher">
+  <style>
+    .row { animation: row 9s infinite both cubic-bezier(.2,.9,.3,1); }
+    .bar { transform-box: fill-box; transform-origin: left; animation: bar 9s infinite both ease-out; }
+    @keyframes row { 0% { opacity: 0; transform: translateX(-60px); } 7%, 93% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+    @keyframes bar { 0%, 24% { transform: scaleX(0); } 36%, 100% { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) { .row, .bar { animation: none; } }
+  </style>
+  <rect width="1200" height="400" rx="16" fill="#0c0e1c"/>
+  <rect x="676" y="24" width="480" height="352" rx="18" fill="#2f4dff"/>
+  <g fill="#fff" font-family="Archivo, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="700" y="64" font-size="24" font-weight="700">English practice test</text>
+    <g class="row" style="animation-delay:0s">
+      <rect x="700" y="84" width="432" height="58" rx="9" fill="#151930"/>
+      <rect x="716" y="101" width="24" height="24" rx="6" fill="#ffe45c"/>
+      <text x="756" y="120" font-size="21" font-weight="600">Reading</text>
+      <rect x="890" y="109" width="222" height="9" rx="4.5" fill="#2d3463"/>
+      <rect class="bar" style="animation-delay:0s" x="890" y="109" width="222" height="9" rx="4.5" fill="#ffe45c"/>
+    </g>
+    <g class="row" style="animation-delay:0.35s">
+      <rect x="700" y="152" width="432" height="58" rx="9" fill="#151930"/>
+      <rect x="716" y="169" width="24" height="24" rx="6" fill="#93a5ff"/>
+      <text x="756" y="188" font-size="21" font-weight="600">Listening</text>
+      <rect x="890" y="177" width="222" height="9" rx="4.5" fill="#2d3463"/>
+      <rect class="bar" style="animation-delay:0.35s" x="890" y="177" width="222" height="9" rx="4.5" fill="#93a5ff"/>
+    </g>
+    <g class="row" style="animation-delay:0.7s">
+      <rect x="700" y="220" width="432" height="58" rx="9" fill="#151930"/>
+      <rect x="716" y="237" width="24" height="24" rx="6" fill="#ff7354"/>
+      <text x="756" y="256" font-size="21" font-weight="600">Speaking</text>
+      <rect x="890" y="245" width="222" height="9" rx="4.5" fill="#2d3463"/>
+      <rect class="bar" style="animation-delay:0.7s" x="890" y="245" width="177.60000000000002" height="9" rx="4.5" fill="#ff7354"/>
+    </g>
+    <g class="row" style="animation-delay:1.0499999999999998s">
+      <rect x="700" y="288" width="432" height="58" rx="9" fill="#151930"/>
+      <rect x="716" y="305" width="24" height="24" rx="6" fill="#dfe6ff"/>
+      <text x="756" y="324" font-size="21" font-weight="600">Writing</text>
+      <rect x="890" y="313" width="222" height="9" rx="4.5" fill="#2d3463"/>
+      <rect class="bar" style="animation-delay:1.0499999999999998s" x="890" y="313" width="199.8" height="9" rx="4.5" fill="#dfe6ff"/>
+    </g>
+    <g font-size="96" font-weight="800" letter-spacing="-3">
+      <text x="44" y="142">Hadi</text>
+      <text x="44" y="234">Aghandeh</text>
+    </g>
+    <text x="48" y="298" font-size="25" fill="#b9c1ea">
+      <tspan x="48" dy="0">Senior full-stack developer and</tspan><tspan x="48" dy="34">interdisciplinary researcher</tspan>
+    </text>
+  </g>
+</svg>

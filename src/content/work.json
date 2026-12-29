@@ -1,0 +1,48 @@
+[
+  {
+    "period": "Dec 2022 to now",
+    "role": "Senior Full-Stack Developer",
+    "company": "Elate Education",
+    "place": "",
+    "summary": "I joined as a junior developer and grew into the senior role, working on Interactivo, a scalable digital language-assessment platform.",
+    "points": [
+      "Designed and implemented online test management, exam workflows, scoring systems and assessment features.",
+      "Developed and maintained Laravel and Vue.js applications, REST API integrations, SAML single sign-on and asynchronous processing.",
+      "Developed cloud infrastructure on AWS ECS Fargate, RDS/Aurora, S3, CloudFront, SQS and DynamoDB, with autoscaling, monitoring and CI/CD.",
+      "Built WebRTC audio recording and media processing with AWS MediaConvert, and integrated AWS IVS screen and webcam recording for exam proctoring."
+    ],
+    "tags": ["Laravel", "Vue.js", "AWS", "WebRTC", "SAML SSO"],
+    "figure": {
+      "type": "modules",
+      "title": "From legacy monolith to modular monolith",
+      "before": "Legacy monolith",
+      "after": "Modular monolith",
+      "modules": ["Tests", "Exams", "Scoring", "Recording", "Proctoring", "Sign-in"],
+      "caption": "I contributed to this migration, focusing on scalability, reliability and maintainability. Blocks are features I worked on, not the exact module list."
+    }
+  },
+  {
+    "period": "Oct to Dec 2026",
+    "role": "Visiting Research Fellow",
+    "company": "CILS Centre, Università per Stranieri di Siena",
+    "place": "Siena, Italy",
+    "summary": "Research on technology and AI for language learning and assessment."
+  },
+  {
+    "period": "Feb 2019 to Sep 2020",
+    "role": "Full-Stack Developer",
+    "company": "Rasht Online",
+    "place": "Rasht, Iran",
+    "summary": "I architected and developed high-traffic, interactive e-commerce platforms, scaling them to support thousands of active users.",
+    "points": [
+      "Implemented real-time features with WebSockets for action-based interactions and live data updates.",
+      "Engineered responsive single-page applications, optimising client-side performance, state management and API integrations."
+    ],
+    "tags": ["WebSockets", "SPAs", "E-commerce"],
+    "figure": {
+      "type": "broadcast",
+      "title": "One action, every screen updated",
+      "caption": "Live updates pushed over WebSockets. Click a screen to send one."
+    }
+  }
+]
